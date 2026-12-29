@@ -51,6 +51,7 @@ Live products I build and run with [Code Peacock](https://codepeacock.com/produc
 | **[Orbit SEO](https://orbit.codepeacock.com)** | AI SEO agent with a free site audit | |
 | **[CodePeacock Books](https://books.codepeacock.com)** | Bedtime stories, language learning, AI for kids and puzzle books | [Read online](https://books.codepeacock.com/read/) |
 | **[Ghar Ki Sansad](https://gharkisansad.codepeacock.com)** | Hindi family comedy, told in parliament style | |
+| **[voicetail](https://github.com/tiwariankit1001/voicetail)** | Free, open-source tool that removes the noise burst at the end of AI voice files | |
 
 **In development:** [UPIDirect](https://upidirect.codepeacock.com) (UPI payments straight to the merchant's bank account) · AcademyOS (one app to run an academy) · Gyan Yuddh (multiplayer quiz)
 
