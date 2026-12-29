@@ -32,16 +32,34 @@ I'm the **Founder of [Code Peacock](https://codepeacock.com)** — a team of 15+
 
 ---
 
-### 🚀 Featured Work
+### 🚀 Products
 
-| Project | What it is | Stack |
+Live products I build and run with [Code Peacock](https://codepeacock.com/products/):
+
+| Product | What it is | Also on |
 | :--- | :--- | :--- |
-| **[GETS Abacus Enterprise](https://github.com/tiwariankit1001/gets-abacus-enterprise)** | Enterprise web app for the world's first Rhythmic Abacus Program™ | `Next.js` `TypeScript` |
-| **[Santbetra Astrologer](https://github.com/tiwariankit1001/santbetra-astrologer)** | Vedic astrology platform with a futuristic booking experience | `TypeScript` `React` |
-| **[Abheepsa Academy](https://github.com/tiwariankit1001/AbheepsaAcademyApp)** | Academy management app — multi-role auth and scheduling | `TypeScript` |
-| **[Code Peacock](https://codepeacock.com)** | The agency itself — case studies and client work | `Web` |
+| **[CodePeacock Academy](https://academy.codepeacock.com)** | Free whiteboard video lessons for Flowable, Kafka, Pega and AI certifications | |
+| **[AI Smart Kids](https://kids.codepeacock.com)** | Free games that teach children aged 4–12 how AI works | |
+| **[SpeakWell](https://speakwell.codepeacock.com)** | Free, ad-free speaking practice with instant feedback | |
+| **[Batwara](https://getbatwara.cloud)** | Split trip, home and group expenses with friends | [iPhone](https://apps.apple.com/app/id6833346853) · [Android](https://play.google.com/store/apps/details?id=cloud.getbatwara.app) |
+| **[Books & Notes](https://apps.apple.com/app/id6837415514)** | Handwriting notebook, PDF annotator and eBook reader for iPad and iPhone | |
+| **[Jyoti Yatra](https://jyotiyatra.in)** | Hindi Panchang, daily Rashifal, digital jap mala and festival stories | [Android](https://play.google.com/store/apps/details?id=in.jyotiyatra.app) · [YouTube](https://www.youtube.com/@JyotiYatra) |
+| **[TechUpdateAI](https://techupdateai.com)** | AI, programming and DevOps explained simply | [Free tools](https://techupdateai.com/tools/) |
+| **[Orbit SEO](https://orbit.codepeacock.com)** | AI SEO agent with a free site audit | |
+| **[CodePeacock Books](https://books.codepeacock.com)** | Bedtime stories, language learning, AI for kids and puzzle books | [Read online](https://books.codepeacock.com/read/) |
+| **[Ghar Ki Sansad](https://gharkisansad.codepeacock.com)** | Hindi family comedy, told in parliament style | |
 
-> 🔒 Most of my work lives in private client repositories — **happy to share access or walk through the code on demand**. Just [get in touch](mailto:info@codepeacock.com). The case studies at **[codepeacock.com/showcase](https://codepeacock.com/showcase.html)** cover what's under the hood.
+**In development:** [UPIDirect](https://upidirect.codepeacock.com) (UPI payments straight to the merchant's bank account) · AcademyOS (one app to run an academy) · Gyan Yuddh (multiplayer quiz)
+
+**Built for clients**
+
+| Client | What we built | Also on |
+| :--- | :--- | :--- |
+| **[Walnut Academy](https://walnutacademy.site)** | Learning platform for abacus and academic coaching | [Android](https://play.google.com/store/apps/details?id=com.walnutacademy.app) |
+| **[School of Carnatic Music](https://schoolofcarnaticmusic.com)** | Website and student platform for a music school | |
+| **[GETS Abacus](https://getsabacus.codepeacock.com)** | Student onboarding, payments and billing | |
+
+> 🔒 The source code for these products is private. To talk about the work, [get in touch](mailto:info@codepeacock.com).
 
 ---
 
