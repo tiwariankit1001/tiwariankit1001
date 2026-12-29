@@ -66,12 +66,7 @@ Live products I build and run with [Code Peacock](https://codepeacock.com/produc
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tiwariankit1001&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tiwariankit1001&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tiwariankit1001&hide_border=true&theme=tokyonight" alt="Streak stats" />
+  <img src="https://streak-stats.demolab.com/?user=tiwariankit1001&hide_border=true&theme=tokyonight" alt="Streak stats" />
 </p>
 
 ---
