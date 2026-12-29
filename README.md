@@ -56,7 +56,7 @@ Live products I build and run with [Code Peacock](https://codepeacock.com/produc
 | Client | What we built | Also on |
 | :--- | :--- | :--- |
 | **[Walnut Academy](https://walnutacademy.site)** | Learning platform for abacus and academic coaching | [Android](https://play.google.com/store/apps/details?id=com.walnutacademy.app) |
-| **[School of Carnatic Music](https://schoolofcarnaticmusic.com)** | Website and student platform for a music school | |
+| **[School of Carnatic Music](https://schoolofcarnaticmusic.com)** | Website, student platform and Android app for a music school | [Android](https://play.google.com/store/apps/details?id=com.schoolofcarnaticmusic.app) |
 | **[GETS Abacus](https://getsabacus.codepeacock.com)** | Student onboarding, payments and billing | |
 
 > 🔒 The source code for these products is private. To talk about the work, [get in touch](mailto:info@codepeacock.com).
