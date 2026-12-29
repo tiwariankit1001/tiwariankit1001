@@ -53,15 +53,15 @@ Live products I build and run with [Code Peacock](https://codepeacock.com/produc
 
 **Built for clients**
 
-| Client | What we built | Also on |
-| :--- | :--- | :--- |
-| **[Walnut Academy](https://walnutacademy.site)** | Learning platform for abacus and academic coaching | [Android](https://play.google.com/store/apps/details?id=com.walnutacademy.app) |
-| **[School of Carnatic Music](https://schoolofcarnaticmusic.com)** | Website, student platform and Android app for a music school | [Android](https://play.google.com/store/apps/details?id=com.schoolofcarnaticmusic.app) |
-| **[GETS Abacus](https://getsabacus.codepeacock.com)** | Student onboarding, payments and billing | |
+| Client | What we built |
+| :--- | :--- |
+| **Walnut Academy** | Learning platform and mobile app for an education provider |
+| **School of Carnatic Music** | Live-class platform and mobile app for a music school |
+| **GETS Abacus** | Student onboarding, payments and billing |
 
 ### 🔒 Client Confidentiality
 
-Protecting client information comes first. Client data, source code and internal documents are confidential, and I do not disclose them on GitHub. Client repositories stay private, and this page lists only publicly available websites and apps.
+Protecting client information comes first. Client data, source code and internal documents are confidential, and I do not disclose them on GitHub. Client repositories stay private, and I do not link to client websites or systems.
 
 To talk about the work, [get in touch](mailto:info@codepeacock.com).
 
