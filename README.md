@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://codepeacock.com"><img src="https://img.shields.io/badge/Code_Peacock-codepeacock.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Code Peacock" /></a>
+  <a href="https://ankit.codepeacock.com"><img src="https://img.shields.io/badge/Resume-ankit.codepeacock.com-0F1E26?style=for-the-badge&logo=readme&logoColor=white" alt="Resume" /></a>
   <a href="mailto:info@codepeacock.com"><img src="https://img.shields.io/badge/Email-info@codepeacock.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=tiwariankit1001&style=for-the-badge&color=0A66C2&label=Profile+Views" alt="Profile views" />
 </p>
@@ -15,6 +16,8 @@
 ### 🦚 About
 
 I'm the **Founder of [Code Peacock](https://codepeacock.com)** — a team of 15+ engineers building custom software for modern businesses. I spend my days architecting **enterprise PWAs**, **real-time platforms**, and **AI-assisted internal tooling**, and my nights convincing TypeScript that I meant to do that.
+
+15+ years building enterprise software for UBS, Credit Suisse and IBM, now with generative AI.
 
 - 🎯 Focused on **React / TypeScript / Next.js** frontends with **Python** and **Supabase** backends
 - 🏗️ Building enterprise PWAs, real-time platforms, and the internal tooling that keeps them running
