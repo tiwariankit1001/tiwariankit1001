@@ -59,7 +59,11 @@ Live products I build and run with [Code Peacock](https://codepeacock.com/produc
 | **[School of Carnatic Music](https://schoolofcarnaticmusic.com)** | Website, student platform and Android app for a music school | [Android](https://play.google.com/store/apps/details?id=com.schoolofcarnaticmusic.app) |
 | **[GETS Abacus](https://getsabacus.codepeacock.com)** | Student onboarding, payments and billing | |
 
-> 🔒 The source code for these products is private. To talk about the work, [get in touch](mailto:info@codepeacock.com).
+### 🔒 Client Confidentiality
+
+Protecting client information comes first. Client data, source code and internal documents are confidential, and I do not disclose them on GitHub. Client repositories stay private, and this page lists only publicly available websites and apps.
+
+To talk about the work, [get in touch](mailto:info@codepeacock.com).
 
 ---
 
