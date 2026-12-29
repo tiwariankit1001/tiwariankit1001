@@ -17,7 +17,7 @@
 
 I'm the **Founder of [Code Peacock](https://codepeacock.com)** — a team of 15+ engineers building custom software for modern businesses. I spend my days architecting **enterprise PWAs**, **real-time platforms**, and **AI-assisted internal tooling**, and my nights convincing TypeScript that I meant to do that.
 
-15+ years building enterprise software for UBS, Credit Suisse and IBM, now with generative AI.
+16+ years building enterprise software for UBS, Credit Suisse and IBM, now with generative AI.
 
 - 🎯 Focused on **React / TypeScript / Next.js** frontends with **Python** and **Supabase** backends
 - 🏗️ Building enterprise PWAs, real-time platforms, and the internal tooling that keeps them running
